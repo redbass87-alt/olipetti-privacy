@@ -8,7 +8,7 @@
 
 **நாங்கள் படிக்கும் தகவல்:** Notification Access அனுமதி மூலம் பணம் தொடர்பான ஆப்புகளின் அறிவிப்புகளை மட்டும் படிக்கிறோம். தொகையைக் குரலில் சொல்லவும், உங்கள் பணப் பட்டியலில் காட்டவும் மட்டுமே இதைப் பயன்படுத்துகிறோம்.
 
-**ஃபோனில் சேமிப்பவை:** பணத்தின் தொகை, நேரம் மற்றும் அறிவிப்பில் தெரிந்தால் அனுப்பியவரின் பெயர்; நீங்கள் உள்ளிடும் கடைப் பெயர், UPI ID, QR; உங்கள் PIN; மொழி மற்றும் அமைப்புகள்; நிபந்தனைகளை ஏற்ற பதிவு; UPI ID மாற்றப் பதிவு; பிழைப் பதிவு. அனுப்பியவரின் பெயர் உங்கள் பட்டியலில் காட்டுவதற்கு மட்டுமே, அது ஃபோனுக்குள் மட்டுமே இருக்கும். வங்கிக் கணக்கு எண்கள், தொலைபேசி எண்களைச் சேமிப்பதில்லை.
+**ஃபோனில் சேமிப்பவை:** பணத்தின் தொகை, நேரம் மற்றும் அறிவிப்பில் தெரிந்தால் அனுப்பியவரின் பெயர்; நீங்கள் உள்ளிடும் கடைப் பெயர், UPI ID, QR; ஆப் PIN; மொழி மற்றும் அமைப்புகள்; நிபந்தனைகளை ஏற்ற பதிவு; UPI ID மாற்றப் பதிவு; பிழைப் பதிவு. அனுப்பியவரின் பெயர் உங்கள் பட்டியலில் காட்டுவதற்கு மட்டுமே, அது ஃபோனுக்குள் மட்டுமே இருக்கும். வங்கிக் கணக்கு எண்கள், தொலைபேசி எண்களைச் சேமிப்பதில்லை.
 
 **இணையம்:** இந்த ஆப்புக்கு இணைய அனுமதி இல்லை. உங்கள் தகவல்கள் எங்களுக்கோ மூன்றாம் தரப்புக்கோ அனுப்பப்படுவதில்லை. விளம்பரங்கள், பகுப்பாய்வுக் கருவிகள் (analytics) இல்லை.
 
@@ -28,7 +28,7 @@
 
 **What we read:** Through Notification Access we read notifications of payment-related apps only, and use them only to announce the amount by voice and to show payments in your own payment list.
 
-**What is stored on the phone:** payment amount, time and, when shown in the notification, the sender's name; the shop name, UPI ID and QR you enter; your PIN; language and settings; the record of accepting the terms; a log of UPI ID changes; an error log. The sender's name is stored only to show it in your payment list and stays on your phone. We do not store bank account numbers or phone numbers.
+**What is stored on the phone:** payment amount, time and, when shown in the notification, the sender's name; the shop name, UPI ID and QR you enter; your App PIN; language and settings; the record of accepting the terms; a log of UPI ID changes; an error log. The sender's name is stored only to show it in your payment list and stays on your phone. We do not store bank account numbers or phone numbers.
 
 **Internet:** The app has no internet permission. Your data is not sent to us or to any third party. No ads, no analytics.
 
